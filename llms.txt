@@ -10,6 +10,10 @@
 - [How to decide Go or No-Go on a tender](https://bridgia-sa.com/go-no-go-decision-saudi-tenders): six-question scoring framework for tender decisions
 - [How to track tenders in Saudi Arabia without missing deadlines](https://bridgia-sa.com/tender-tracking-saudi-arabia): sources and a weekly workflow
 - [Business development office or CRM: what is the difference?](https://bridgia-sa.com/business-development-office-vs-crm): how the two differ and fit together
+- [What a tender pre-qualification checklist should contain](https://bridgia-sa.com/tender-pre-qualification-checklist): eligibility, registrations, experience, finances and dates
+- [How to read the requirements of an RFP before deciding](https://bridgia-sa.com/how-to-read-an-rfp-before-bidding): reading order and the clauses that change the answer
+- [How much guarantee capacity to keep free when bidding](https://bridgia-sa.com/bid-guarantee-capacity): guarantee types, counting commitments and keeping a reserve
+- [A weekly report a CEO actually reads](https://bridgia-sa.com/weekly-business-development-report): a one-page weekly report layout
 
 ## Contact
 bd@bridgia-sa.com

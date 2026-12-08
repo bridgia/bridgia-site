@@ -1,0 +1,15 @@
+# Bridgia
+
+> Bridgia Business Excellence Services (Bridgia, بريجيا) is a Saudi company. Its first product, Bridgia Office, is a business development office for companies that win work through tenders and invitations in Saudi Arabia. It finds and qualifies opportunities, scores each one, drafts the response and brings every Go or No-Go decision to the leader for approval. It is not a CRM.
+
+## Pages
+- [Home (English)](https://bridgia-sa.com/): what Bridgia Office does, how it works, trust and pilot request form
+- [Home (Arabic)](https://bridgia-sa.com/ar): the same in Arabic
+
+## Guides
+- [How to decide Go or No-Go on a tender](https://bridgia-sa.com/go-no-go-decision-saudi-tenders): six-question scoring framework for tender decisions
+- [How to track tenders in Saudi Arabia without missing deadlines](https://bridgia-sa.com/tender-tracking-saudi-arabia): sources and a weekly workflow
+- [Business development office or CRM: what is the difference?](https://bridgia-sa.com/business-development-office-vs-crm): how the two differ and fit together
+
+## Contact
+bd@bridgia-sa.com
